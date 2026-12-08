@@ -28,7 +28,7 @@ async def paginaInicial():
     return "Bem-vindo a página inicial do gestor de tarefas."
 
 #Rota para listar todas as tarefas
-@app.get("/tarefas", response_model=List[Tarefa])
+@app.get("/tarefas", response_model=List[Tarefa],status_code=200)
 async def listarTarefas():
     """Retorna a lista de todas as tarefas"""
     return gestorBD.buscarTodasTarefas()
