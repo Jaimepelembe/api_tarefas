@@ -84,3 +84,5 @@ async def deletarTarefa(id_tarefa:int):
     
     else:
         raise HTTPException(status_code=404, detail="Voce digitou um ID incorrecto.")
+
+#Comando para rodar o backend:   uvicorn main:app --host localhost --port 8000  --reload
